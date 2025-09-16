@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@font-face{
+    font-family: "Raleway";
+    src: url('../font/Raleway-VariableFont_wght.woff');
+    src: url('../font/Raleway-VariableFont_wght.ttf') format('truetype'),
+    url('../font/Raleway.otf') format('opentype');
+}
+
+p {
+    font-family: "Raleway", serif;
+}
+
+body {
+    
+    max-width: 1160px;
+    margin: auto;
+}
+
+header {
+    background-color: #00a3ad;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centrage horizontal global */
+    position: relative;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    position: relative;
+}
+
+.profile-picture {
+    position: absolute;
+    left: 20px; /* Positionne la photo à gauche */
+}
+
+.profile-picture img {
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    border: 5px solid white;
+}
+ .photo-profil {
+      width: 200px; /* taille initiale */
+      transition: transform 0.3s ease;
+      cursor: zoom-in; /* curseur en forme de loupe */
+    }
+
+    .photo-profil:hover {
+      transform: scale(1.05); /* effet de zoom au survol */
+    }
+
+.info {
+    margin: 0 auto;
+    text-align: center;
+    flex: 1;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+h3{
+    margin: 0;
+}
+h1, h2, h3{
+    font-family: "lato";
+}
+.info h1 {
+    margin: 0;
+    font-size: 2em.
+}
+
+.info h2 {
+    margin: 5px 0;
+    font-weight: normal;
+    font-size: 1.2em;
+}
+.contact-info {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, auto); /* 2 colonnes */
+    gap: 20px 60px; /* espacement vertical et horizontal */
+    justify-content: center;
+}
+.contact-info li {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: white;
+    font-weight: 500;
+}
+.contact-info i {
+    margin-right: 15px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+.right, .left {
+    padding: 20px;
+}
+.right{
+    background-color: #F5F5F5;
+}
+
+
+footer {
+background-color: #16a2ac;
+color: white;
+text-align: center;
+padding: 20px 0;
+font-family: Arial, sans-serif;
+}
+
+.footer-icons {
+margin-bottom: 10px;
+}
+
+.footer-icons a {
+color: white;
+margin: 0 10px;
+font-size: 24px;
+text-decoration: none;
+transition: color 0.3s;
+}
+
+.footer-icons a:hover {
+color: #dddddd;
+}
+
+.footer-text {
+font-size: 12px;
+font-style: italic;
+}
+.right {
+    background-color: #f4fafa;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.right h3 {
+  color: #16a2ac;
+  margin-bottom: 5px;
+}
+
+.right hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.right ul {
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.skills li,
+.languages li,
+.qualities li,
+.interests li {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.stars {
+  color: #16a2ac;
+  margin-left: 10px;
+  float: right;
+}
+
+.languages li span {
+  float: right;
+  color: #666;
+  font-size: 12px;
+}
+
+.qualities li::before,
+.interests li::before {
+  content: "■";
+  color: #16a2ac;
+  font-size: 10px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.left h3 {
+  color: #16a2ac;
+  margin-bottom: 5px;
+}
+
+.left hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.entry {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-family: "Raleway", serif;
+
+}
+
+.entry div {
+  max-width: 70%;
+}
+.entry .date {
+  color: #16a2ac;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.entry:hover{
+    background-color: #E3E3E3;
+    cursor: pointer;
+    padding: 10px;
+    transition: 1.5s;
+    border-left: 5px solid #17ABB3;
+}
+.skills li {
+    font-weight: 600;
+}
